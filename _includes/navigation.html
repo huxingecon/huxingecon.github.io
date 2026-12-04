@@ -1,6 +1,9 @@
 <header class="site-header">
   <div class="navigation-wrapper{% if page.url == '/' %} navigation-wrapper-home{% endif %}">
-    <a class="site-name" href="{{ '/' | relative_url }}">Xing Hu <span>Economics</span></a>
+    <a class="site-name" href="{{ '/' | relative_url }}">
+      <span class="site-wordmark">Xing Hu <span class="site-tagline">Economics</span></span>
+      <img class="site-logo" src="{{ '/assets/images/branding/hx-logo.png' | relative_url }}" alt="" width="1254" height="1254" />
+    </a>
     {% assign current_url = page.url | remove: 'index.html' %}
     <nav aria-label="Main navigation">
       <ul class="navigation-links">
